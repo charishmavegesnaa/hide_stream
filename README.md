@@ -5,7 +5,6 @@ HideStream is a Python desktop application for securely hiding secret messages i
 
 Project Structure:
 
-text
 hide_stream/
 │
 ├── HideStream.py           # Main Tkinter application with all steganography/encryption logic
@@ -17,6 +16,7 @@ hide_stream/
 ├── text_out.txt            # Output text file (with/after hiding)
 ├── video.avi               # Sample input video file
 ├── video_out.avi           # Output video file (with/after hiding)
+
 
 Technologies Used:
 
